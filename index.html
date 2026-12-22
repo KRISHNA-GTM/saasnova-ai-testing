@@ -473,6 +473,12 @@ h1, h2, h3, h4, h5, h6 {
 .prog-section li { font-size: 13px; color: #1E293B; font-weight: 500; line-height: 1.5; display: flex; align-items: flex-start; gap: 8px; }
 .prog-section li::before { font-weight: 800; font-size: 12px; margin-top: 1px; flex-shrink: 0; }
 
+/* Keep every card row on one line on small laptops so the 3 cards stay aligned */
+@media (min-width: 1025px) and (max-width: 1279px) {
+  .sn-prog-card { padding: 32px 18px; }
+  .sn-prog-card .prog-section ul { padding-left: 0 !important; }
+}
+
 .card-ignite .prog-section h4 { color: var(--blue); }
 .card-ignite .prog-section li::before { content: '✓'; color: var(--blue); }
 
@@ -1010,10 +1016,10 @@ gtag('config', 'G-185EJ40PT4');
           <div class="prog-section" style="margin-bottom:24px">
             <h4 style="font-size:14px; color:var(--text-primary); margin-bottom:12px; font-weight:700;">What You Get</h4>
             <ul style="font-size:13px; color:var(--text-secondary); line-height:1.6; padding-left:18px; margin:0;">
-              <li>Optimized Marketplace listing</li>
-              <li>Cloud-aligned Better Together messaging</li>
-              <li>Partner portal readiness</li>
-              <li>Marketplace score & hygiene review</li>
+              <li>Consultant-led value proposition</li>
+              <li>Product market fit analysis</li>
+              <li>Strategic investor plan</li>
+              <li>Optimized Marketplace listing & hygiene</li>
               <li>Early co-sell activation guidance</li>
               <li>Next-stage scaling roadmap</li>
             </ul>
@@ -1022,8 +1028,9 @@ gtag('config', 'G-185EJ40PT4');
           <div class="prog-section" style="margin-bottom:24px">
             <h4 style="font-size:14px; color:var(--text-primary); margin-bottom:12px; font-weight:700;">Impact</h4>
             <ul style="font-size:13px; color:var(--text-secondary); line-height:1.6; padding-left:18px; margin:0;">
-              <li>Baseline Alignment</li>
-              <li>Foundational GTM Messaging</li>
+              <li>Better Together Messaging</li>
+              <li>Product Differentiation</li>
+              <li>Investor & Board-Level Perspective</li>
               <li>Early Co-Sell Activation</li>
               <li>Marketplace GTM Foundation</li>
             </ul>
@@ -1033,7 +1040,7 @@ gtag('config', 'G-185EJ40PT4');
           <div style="margin-top:auto; padding-top:20px; border-top: 1px solid var(--border-light); margin-bottom:24px;">
             <span style="display:block; font-size:10px; font-weight:800; color:#004a99; text-transform:uppercase; margin-bottom:4px;">Ideal Stage</span>
             <p style="font-size:13px; font-weight:500; color:var(--text-primary); margin:0; line-height:1.4;">
-              <strong>Pre‑Series A → Series A.</strong> For ISVs needing a cloud marketplace listing or those already listed with little to no traction.
+              <strong>Pre‑Series A → Series A.</strong> ISVs not yet listed, or listed with little to no traction.
             </p>
           </div>
         </div>
@@ -1055,22 +1062,23 @@ gtag('config', 'G-185EJ40PT4');
           <div class="prog-section" style="margin-bottom:24px">
             <h4 style="font-size:14px; color:var(--text-primary); margin-bottom:12px; font-weight:700;">What You Get</h4>
             <ul style="font-size:13px; color:var(--text-secondary); line-height:1.6; padding-left:18px; margin:0;">
+              <li>Demand gen: content, events, AI visibility</li>
+              <li>Retain, renew & upsell strategy</li>
               <li>Verified US co‑sell opportunities</li>
               <li>First US cloud‑attributable signal</li>
-              <li>PRM Implemented & consumption data</li>
               <li>Executive US GTM evidence package</li>
               <li>US partner + Channel map</li>
-              <li>ISV Accelerate progression proof</li>
             </ul>
           </div>
 
           <div class="prog-section" style="margin-bottom:24px">
             <h4 style="font-size:14px; color:var(--text-primary); margin-bottom:12px; font-weight:700;">Impact</h4>
             <ul style="font-size:13px; color:var(--text-secondary); line-height:1.6; padding-left:18px; margin:0;">
+              <li>More qualified leads</li>
+              <li>More joint assets</li>
+              <li>Increased TCV</li>
               <li>2-4X stronger US field engagement</li>
               <li>40-60% fewer US co‑sell rejections</li>
-              <li>1-2 quarters earlier US visibility</li>
-              <li>Validated US GTM traction</li>
             </ul>
           </div>
 
@@ -1100,23 +1108,23 @@ gtag('config', 'G-185EJ40PT4');
           <div class="prog-section" style="margin-bottom:24px">
             <h4 style="font-size:14px; color:var(--text-primary); margin-bottom:12px; font-weight:700;">What You Get</h4>
             <ul style="font-size:13px; color:var(--text-secondary); line-height:1.6; padding-left:18px; margin:0;">
+              <li>Channel strategy & SI/GSI motion map</li>
               <li>Multi-cloud co‑sell (AWS, Azure, GCP)</li>
               <li>Scalable attribution model</li>
               <li>3-Hyperscaler Marketplace hygiene</li>
               <li>PRM partner lifecycle automation</li>
               <li>GTM report with multi-cloud evidence</li>
-              <li>SI/GSI engagement & motion map</li>
             </ul>
           </div>
 
           <div class="prog-section" style="margin-bottom:24px">
             <h4 style="font-size:14px; color:var(--text-primary); margin-bottom:12px; font-weight:700;">Impact</h4>
             <ul style="font-size:13px; color:var(--text-secondary); line-height:1.6; padding-left:18px; margin:0;">
+              <li>Force multiplier via partners</li>
               <li>3–5X attributable cloud revenue</li>
               <li>2–3X stronger SI/GSI alignment</li>
               <li>40–60% higher co‑sell acceptance</li>
               <li>25–40% Marketplace lift</li>
-              <li>Series B &rarr; C scale engine</li>
             </ul>
           </div>
 
@@ -1559,6 +1567,24 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Interactive Testimonial Logic & Auto-Rotator
   try {
     const testData = [
+      {
+        id: 'penta', logo: 'images/Storefront/pentasecurity-logo.png', name: 'Penta Security',
+        quotes: [
+          { tab: 'Jay Park', text: '“The AWS AI Software Competency had been on our roadmap for months. SaaSNova owned the entire process and made it seamless, from technical assessment and architecture documentation to customer evidence and final approval. As our AWS go-to-market partner, they also helped us sharpen how we position Cloudbric’s AI capabilities within the AWS ecosystem. With the competency, Penta Security now has the AI Software Competency badge, up to $75K in MDF, and faster co-sell opportunities with AWS. SaaSNova didn’t just help us earn a competency. They positioned us to win on AWS.”', author: 'Jay Park', role: 'E-Biz Group Lead, Penta Security' }
+        ]
+      },
+      {
+        id: 'simplesense', logo: 'images/simplesense-logo.png', name: 'Simplesense',
+        quotes: [
+          { tab: 'Eric Kanagy', text: '"For a small business with limited capacity, success with a large channel partner like AWS can be a challenge. SaaSNova has been a force multiplier in accelerating our AWS strategy, helping us launch more listings on AWS Marketplace, unlock over $40K in credits and funding, and bring clarity to how we engage AWS through their Ignite GTM program. Their guidance enabled us to move faster with clarity. I would recommend SaaSNova’s GTM services to any startup looking to accelerate their AWS strategy and implementation."', author: 'Eric Kanagy', role: 'CEO, Simplesense' }
+        ]
+      },
+      {
+        id: 'guarddog', logo: 'images/guarddog-logo.png', name: 'GuardDog',
+        quotes: [
+          { tab: 'Kelly Ryan', text: '"SaaSNova helped us launch our first SaaS listing on AWS Marketplace in just one week, after nearly two years of trying to navigate the process on our own. Their expertise, clarity, and hands-on guidance made an otherwise complex transition to the new AWS Partner Central experience feel simple. SaaSNova didn’t just help us get listed; they helped us finally establish our presence on AWS and move our product to market with confidence."', author: 'Kelly Ryan', role: 'CCO, GuardDog' }
+        ]
+      },
       {
         id: 'safe', logo: 'images/Safe one Light-logo.svg', name: 'Safe Security',
         quotes: [
